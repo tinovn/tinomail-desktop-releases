@@ -1,7 +1,7 @@
 # TinoMail Desktop — bản cài
 
 Ứng dụng email cho máy tính của Tino: TinoMail, Gmail, Outlook và mọi hộp thư IMAP/POP3 trong một cửa sổ.
-Giới thiệu: https://tino.vn/apps/tinomail · Hỗ trợ: https://tino.vn/apps/tinomail/support · Quyền riêng tư: https://tino.vn/apps/tinomail/privacy
+Giới thiệu: https://tino.vn/tino-mail · Hỗ trợ: https://tino.vn/apps/tinomail/support · Quyền riêng tư: https://tino.vn/apps/tinomail/privacy
 
 **Tải bản mới nhất:** [Releases](https://github.com/tinovn/tinomail-desktop-releases/releases/latest)
 
@@ -23,6 +23,6 @@ Bản chính thức sẽ có trên Mac App Store và Microsoft Store.
 
 # TinoMail Desktop — installers
 
-Tino's desktop mail app for TinoMail, Gmail, Outlook and any IMAP/POP3 mailbox. Download the latest version from
+Tino's desktop mail app (https://tino.vn/tino-mail) for TinoMail, Gmail, Outlook and any IMAP/POP3 mailbox. Download the latest version from
 [Releases](https://github.com/tinovn/tinomail-desktop-releases/releases/latest). Current builds are test builds and
 are not signed yet (macOS: Privacy & Security › Open Anyway; Windows: More info › Run anyway).
